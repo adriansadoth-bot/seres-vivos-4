@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Taxonomía - Grado 7°</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Explorador de los 5 Reinos</h1>
+        <p>Ciencias Naturales - Educación Secundaria</p>
+    </header>
+
+    <main id="app-container">
+        <!-- Sección de Exploración -->
+        <section id="teoria" aria-labelledby="titulo-reinos">
+            <h2 id="titulo-reinos">Fundamentación Científica</h2>
+            <div class="grid-reinos">
+                <!-- Los reinos se cargan dinámicamente o se definen aquí -->
+                <article class="card-reino" data-reino="Animal">
+                    <h3>Reino Animal</h3>
+                    <p>Pluricelulares, heterótrofos y con movimiento.</p>
+                </article>
+                <article class="card-reino" data-reino="Plantae">
+                    <h3>Reino Plantae</h3>
+                    <p>Autótrofos, realizan fotosíntesis.</p>
+                </article>
+                <article class="card-reino" data-reino="Fungi">
+                    <h3>Reino Fungi</h3>
+                    <p>Descomponedores (hongos y levaduras).</p>
+                </article>
+                <article class="card-reino" data-reino="Protista">
+                    <h3>Reino Protista</h3>
+                    <p>Unicelulares simples y algas.</p>
+                </article>
+                <article class="card-reino" data-reino="Monera">
+                    <h3>Reino Monera</h3>
+                    <p>Organismos procariotas (bacterias).</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Práctica: Desafío de Clasificación -->
+        <section id="practica" aria-labelledby="titulo-desafio">
+            <h2 id="titulo-desafio">Desafío: ¿A qué reino pertenezco?</h2>
+            <div id="game-board">
+                <div id="especimen-container">
+                    <div id="card-pregunta" class="floating-card">
+                        <span id="nombre-especimen">Cargando...</span>
+                    </div>
+                </div>
+                <div id="opciones-reinos" class="btn-group">
+                    <!-- Botones generados por JS para accesibilidad -->
+                </div>
+            </div>
+            <div id="feedback" role="alert" aria-live="polite"></div>
+            <div id="puntuacion">Aciertos: <span id="score">0</span></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Crear Aplicaciones WEB - Recurso Educativo Digital</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
